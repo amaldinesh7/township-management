@@ -242,9 +242,19 @@ docker compose up -d      # fresh start
 
 ---
 
-## Default Admin Login
+## Default Logins
+
+### Admin
 
 - **Email:** admin@township.local  
 - **Password:** Admin123!  
+
+### Staff (seeded for development)
+
+| Email                      | Password   |
+|----------------------------|------------|
+| jane.smith@township.local  | Staff123!  |
+| john.doe@township.local    | Staff123!  |
+| alice.wilson@township.local| Staff123!  |
 
 For production, change these in your environment variables.

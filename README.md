@@ -50,7 +50,7 @@ cd server && npm install
 cd ../client && npm install
 ```
 
-4. Seed admin user + categories:
+4. Seed admin, staff users, and categories:
 
 ```bash
 cd server
@@ -64,10 +64,9 @@ cd server && npm run dev
 cd ../client && npm run dev
 ```
 
-Default admin credentials (dev):
+Default credentials (dev) — see [SETUP.md](./SETUP.md) for staff logins:
 
-- `admin@township.local`
-- `Admin123!`
+- Admin: `admin@township.local` / `Admin123!`
 
 ## Notes
 
