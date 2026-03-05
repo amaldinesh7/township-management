@@ -29,7 +29,7 @@ router.put('/staff/:id/approve', auth, requireRole('admin'), async (req, res) =>
 router.get('/staff', auth, requireRole('admin'), async (_req, res) => {
   try {
     const [rows] = await pool.execute(
-      \"SELECT id, name, email FROM users WHERE role = 'staff' AND is_approved = 1 ORDER BY name\"
+      "SELECT id, name, email FROM users WHERE role = 'staff' AND is_approved = 1 ORDER BY name"
     );
     return res.json(rows);
   } catch (error) {

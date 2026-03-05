@@ -10,6 +10,8 @@ Monorepo for a township management system with React + Vite client and Express +
 
 ## Setup
 
+📖 **For a detailed, step-by-step setup guide, see [SETUP.md](./SETUP.md).**
+
 ### Quick setup script
 
 Run the helper script to bootstrap env files and dependencies.
