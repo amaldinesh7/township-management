@@ -10,6 +10,24 @@ Monorepo for a township management system with React + Vite client and Express +
 
 ## Setup
 
+### Quick setup script
+
+Run the helper script to bootstrap env files and dependencies.
+
+Local setup:
+
+```bash
+./scripts/setup.sh
+```
+
+Docker setup (recommended for first run):
+
+```bash
+./scripts/setup.sh --docker
+```
+
+### Manual setup
+
 1. Create the database and tables:
 
 ```sql
@@ -54,3 +72,20 @@ Default admin credentials (dev):
 - Password reset is dev-only: the API returns a reset token.
 - JWT is stored in localStorage for the client.
 - Staff accounts require admin approval.
+
+## Docker
+
+Docker Compose spins up MySQL, the API server, and the React client:
+
+```bash
+docker compose up -d --build
+```
+
+Seed data inside the container:
+
+```bash
+docker compose exec -T server npm run seed
+```
+
+Client: `http://localhost:5173`  
+API: `http://localhost:4000/health`
